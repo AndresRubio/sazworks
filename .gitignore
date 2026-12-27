@@ -1,2 +1,4 @@
 .DS_Store
 .preview/
+_site/
+__pycache__/
